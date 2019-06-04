@@ -50,7 +50,7 @@ This SMILES string is extracted from the RetroPath2.0 node, an .sbml file. To co
 
 The first way to do this is to run the script in the Galaxy servor, which has the advantage of gathering in a same plateform all the tools. However, with this method, the user will need to run himslef the python script. To read the .sbml file, we need to run a package called "libsbml". The user will need to create his own python environment and to download this package. The aim of the Galaxy Project is to make data accessible to users who are not familiar with informatics tools, therefore this solution is not optimal.
 
-Another solution can be to host the tool on a Cloud Service with a REST to run the libsbml package. The advantage is that the user will don't need to install anything. However we need to choose which Cloud Service, and to consider that our data can be deleted by the owner of the Cloud Service (if it's a University for example). Moreover, using an external Cloud Service will cost money : How much are we willing to pay for this platform ? 
+Another solution can be to host the tool on a Cloud Service with a REST to run the libsbml package. The advantage is that the user will not need to install anything. However we need to choose which Cloud Service, and to consider that our data can be deleted by the owner of the Cloud Service (if it's a University for example). Moreover, using an external Cloud Service will cost money : How much are we willing to pay for this platform ? 
 
 Once the Selenzyme tool will be added to the worflow, we want to visualize the network with all the information we need (the SMILES, images of compounds, Gibbs free energy,...) and we want to provide an interactive interface to the user. 
 
@@ -77,7 +77,9 @@ The ideal would be to have the interface already installed on Cytoscape. However
 An other possibility would be to merge in a single file the network, the style and the interaction. It is the same problem with the interaction file which is not doable in Cytoscape.
 
 If we give up the interface with the user, we would like to merge in a single file the network and the style. 
-The problem is that those two files are not in the same format. Network formats such as .gml or .sif can't read style information, which are coded in .xml format. Cytoscape can read a .cyjs file which contains both the network and the style. However we create the pathways networks in Python using the [Networkx library](https://networkx.github.io/), and this library doesn't have the possibility to export the network in a .cyjs file.
+The problem is that those two files are not in the same format. Network formats such as .gml or .sif can't read style information, which are coded in .xml format. Cytoscape can read a .cyjs file which contains both the network and the style. However we create the pathways networks from the .sbml file in Python using the [Networkx library](https://networkx.github.io/), and this library doesn't have the possibility to export the network in a .cyjs file.
+
+The last option is to generate two files : a .gml file generated with Networkx containing the network information, and a .xml style file that contains the style we want to apply to our network. The user will need to upload these two files himself in Cytoscape, but this does not require a significant experience with Cytoscape (_File -> Import -> Network from File and Styles from File_).
 
 
 

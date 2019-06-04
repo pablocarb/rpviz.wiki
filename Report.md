@@ -107,7 +107,8 @@ The last option to generate a network with interaction will to use [Cytoscape.js
 The advantages are the following :
 - No need to install Cytoscape
 - No need to download files
-- Directly usable in Galaxy
+- Directly usable in Galaxy.
+
 By using Cytoscape.js, we can set all the interactions we want.
 
 For the moment, the latter option seems to be the most suitable.

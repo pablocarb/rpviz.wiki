@@ -36,7 +36,7 @@ The nodes are connected with files written in a standard format for workflow com
 
 All those nodes are connected in a single workflow, hosted in a platform of the **Galaxy Project** [*](https://galaxyproject.org/). 
 
-This project is a scientific workflow system that aims to make computational biology accessible to research scientists that do not have computer programming or systems administration experience. [*](https://en.wikipedia.org/wiki/Galaxy_(computational_biology)). It provides a graphical user interface that makes biological data accessible in a easier way.
+This project is a scientific workflow system that aims to make computational biology accessible to research scientists that do not have computer programming or systems administration experience. [*](https://en.wikipedia.org/wiki/Galaxy_(computational_biology)). It provides a graphical user interface that makes biological data accessible in an easier way.
 
 Several other nodes will be added to the previous ones. Among them there is the **Selenzyme Node**[*](http://selenzyme.synbiochem.co.uk/). This node is an enzyme selection tool for metabolic pathway design. 
 The infile is a .csv file with the SMILES of the reaction of interest. The tool helps the user to shortlist the best enzymes candidates for a given pathway step [*](https://www.ncbi.nlm.nih.gov/pubmed/29425325).

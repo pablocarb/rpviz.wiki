@@ -6,8 +6,7 @@ Here we focus on the work package "_WP7: Building e-Tools for multi-facility pro
 A part of this package is to create a workflow that goes from the choice of a molecule of interest an industry wants to produce (Target molecule) to the DNA sequences to produce this target molecule in a cell-free system. A **worflow** is composed of several nodes, each node is a step in the process. A **node** can be represented as follows : 
 
 <figure>
-  <img src="" alt="Node representation">
-  <figcaption>Diagram of a node</figcaption>
+  <img src="https://raw.githubusercontent.com/pablocarb/rpviz/master/images/node%20diagram.pngm" alt="Node representation"> </img src>
 </figure>
 
 

@@ -54,7 +54,7 @@ Another solution can be to host the tool on a Cloud Service with a REST to run t
 
 Once the Selenzyme tool will be added to the worflow, we want to visualize the network with all the information we need (the SMILES, images of compounds, Gibbs free energy,...) and we want to provide an interactive interface to the user. 
 
-## Visualisation of the pathway in Cytoscape
+## 2 - Visualisation of the pathway in Cytoscape
 
 The [Cytoscape](https://cytoscape.org/) sofware is an open-source platform for visualizing complex networks and integrating these with any type of attribute data. To visualize our pathway, we need three types of files :
 

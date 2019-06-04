@@ -86,6 +86,29 @@ The problem is that those two files are not in the same format. Network formats 
 
 The last option is to generate two files : a .gml file generated with Networkx containing the network information, and a .xml style file that contains the style we want to apply to our network. The user will need to upload these two files himself in Cytoscape, but this does not require a significant experience with Cytoscape (_File -> Import -> Network from File and Styles from File_).
 
+***
+
+Taking into account these Cytoscape properties, we can think about the best way to visualise our pathways networks.
+
+## How and where to visualise the networks ?
 
 
+We can chose either to use Cytoscape or an other tool to visualise our pathways. 
+If we chose Cytoscape, as seen previously we can't provide an interface for the user : he will need to know how to use Cytoscape to access the information he wants.
+To see the network in Cytoscape, we can :
+- generate a .gml network file and a .xml style file that the user will upload himself in Cytoscape
+- generate the network as an URL.
+We can try to merge the network and the style in a single URL, but that means finding a way to create a .cyjs file from Python (therefore without using networkx).
+It can be doable since the network part in the .cyjs file looks like a .json file.
+
+We can also chose to generate our network directly in Galaxy. This enables to have everything in the same platform but we need to ensure we can put some interaction in Galaxy. If it is not possible, we can display a previous image of the network in .png or .svg format in Galaxy.
+
+The last option to generate a network with interaction will to use [Cytoscape.js](http://js.cytoscape.org/) which is a library written in Javascript. We can create an .html file with Python that uses Cytoscape.js properties. 
+The advantages are the following :
+- No need to install Cytoscape
+- No need to download files
+- Directly usable in Galaxy
+By using Cytoscape.js, we can set all the interactions we want.
+
+For the moment, the latter option seems to be the most suitable.
 

@@ -45,7 +45,8 @@ The following steps raise several questions to answer.
 
 ## 1 - How connecting the Selenzyme node to the previous workflow ?
 
-The Selenzyme tool is available online, where the user can upload his own file. This input is a .csv file containing the SMILES of the reaction. This SMILES is extracted from the RetroPath2.0 node, an .sbml file. To connect this two nodes we need a tool that converts the .sbml file  into a .csv one, readable by Selenzyme. This can be done with a python script but there are several possibilities to run this .py script.
+The Selenzyme tool is available online, where the user can upload his own file. This input is a .csv file containing the SMILES of the reaction. The SMILES (simplified molecular-input line-entry system) is a nomenclature that describes the structure of chemical species using short ASCII strings [*](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system).
+This SMILES string is extracted from the RetroPath2.0 node, an .sbml file. To connect this two nodes we need a tool that converts the .sbml file  into a .csv one, readable by Selenzyme. This can be done with a python script but there are several possibilities to run this .py script.
 
 The first way to do this is to run the script on the Galaxy servor, which has the advantage of gathering in a same plateform all the tools. However, with this method, the user will need to run himslef the python script. To read the .sbml file, we need to run a package called "libsbml". The user will need to create his own python environment and to download this package. The aim of the Galaxy Project is to make data accessible to users who are not familiar with informatics tools, therefore this solution is not optimal.
 

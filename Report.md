@@ -5,7 +5,7 @@ The Industrial Biotechnology Innovation and Synthetic Biology Accelerator (IBISB
 Here we focus on the work package "_WP7: Building e-Tools for multi-facility project operation_", which first delivery has been published [*](https://www.ibisba.eu/content/download/4496/40714/version/1/file/IBISBA%201.0_D7.1.pdf).
 A part of this package is to create a workflow that goes from the choice of a molecule of interest an industry wants to produce (target molecule) to the DNA sequences to produce this target molecule in a cell-free system. It will leads to an automated Design-Build-Test-Learn pipeline [*](https://www.nature.com/articles/s42003-018-0076-9).
 
-A **worflow** is composed of several nodes, each node is a step in the process. A **node** can be represented as follows : 
+A **workflow** is composed of several nodes, each node is a step in the process. A **node** can be represented as follows : 
 
 <figure>
   <img src="https://raw.githubusercontent.com/pablocarb/rpviz/master/images/node%20diagram.png" alt="Node representation"> </img src>

@@ -8,7 +8,7 @@ A part of this package is to create a workflow that goes from the choice of a mo
 A **workflow** is composed of several nodes, each node is a step in the process. A **node** can be represented as follows : 
 
 <figure>
-  <img src="https://raw.githubusercontent.com/pablocarb/rpviz/master/images/node%20diagram.png" alt="Node representation"> </img src>
+  <img src="https://raw.githubusercontent.com/pablocarb/rpviz/master/images_report/node%20diagram.png"> </img src>
 </figure>
 
 Several nodes have already been designed :
@@ -32,7 +32,7 @@ The  RP2paths  node  was  developed  to  take  the  output  source scope of Retr
 
 The nodes are connected with files written in a standard format for workflow communication, the SBML format (Systems Biology Markup Language)[*](https://fr.wikipedia.org/wiki/Systems_Biology_Markup_Language). Each heterologous pathway is encoded into an independent SBML file and we can add our own annotations (such as the SMILES, the links to databases like MetaNetX [*](https://www.metanetx.org/) and others).
 
-![Workflow](https://raw.githubusercontent.com/pablocarb/rpviz/master/images/workflow.PNG)
+![Workflow](https://raw.githubusercontent.com/pablocarb/rpviz/master/images_report/workflow.PNG)
 
 All those nodes are connected in a single workflow, hosted in a platform of the **Galaxy Project** [*](https://galaxyproject.org/). 
 

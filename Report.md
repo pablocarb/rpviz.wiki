@@ -134,3 +134,6 @@ If it is not possible, we can think about this solution :
 - Clicking on this button call a function in the network_viewer.js file. This function takes as argument the elements of the network that will be displayed.
 
 This implies that we have a folder with all the svg files, and another with all the network_elements.js files. This is doable but running all the scripts 80 times will require high computation performances.
+
+The overall architecture would be the following : 
+![script diagram](https://github.com/pablocarb/rpviz/blob/master/images_report/script%20diagram.png)

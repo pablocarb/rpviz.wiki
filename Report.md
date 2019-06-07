@@ -90,7 +90,7 @@ The last option is to generate two files : a .gml file generated with Networkx c
 
 Taking into account these Cytoscape properties, we can think about the best way to visualise our pathways networks.
 
-## How and where to visualise the networks ?
+## 3 - How and where to visualise the networks ?
 
 
 We can chose either to use Cytoscape or an other tool to visualise our pathways. 
@@ -117,7 +117,7 @@ For the moment, the latter option seems to be the most suitable.
 
 For one target molecule, several pathways are possible.
 
-## How can we deal with the different pathways for one target molecule ?
+## 4 - How can we deal with the different pathways for one target molecule ?
 
 First of all, it will depend on the type of input. Is it :
 - a single sbml file were each pathway is identified ?

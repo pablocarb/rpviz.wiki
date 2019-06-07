@@ -113,3 +113,22 @@ By using Cytoscape.js, we can set all the interactions we want.
 
 For the moment, the latter option seems to be the most suitable.
 
+For one target molecule, several pathways are possible.
+
+## How can we deal with the different pathways for one target molecule ?
+
+First of all, it will depend on the type of input. Is it :
+- a single sbml file were each pathway is identified ?
+- several sbml files, one per pathway, which means that we can have 80 files for 1 target molecule
+
+For each pathway we need to :
+1. Read the sbml file and extract all the annotations (name, SMILES, links...)
+2. Run the sbml2picture.py Python script and download each svg file. The different pathways share the same target molecule and the same basic compounds (O2, NADH, H2O...) but the intermediate products are different for each pathway. That represents a significant number of svg files that must be stored on the platform.
+3. Run the network2json.py and py2html2.py scripts to download the .json and .js files to display the pathways on the html page.
+
+If we want to display all the different pathways on the same page, we need to be sure that different networks can share the same nodes.
+If it is not possible, we can think about this solution :
+- In a .js file we create a button to chose a specific pathway to display
+- Clicking on this button call a function in the network_viewer.js file. This function takes as argument the elements of the network that will be displayed.
+
+This implies that we have a folder with all the svg files, and another with all the network_elements.js files. This is doable but running all the scripts 80 times will require high computation performances.

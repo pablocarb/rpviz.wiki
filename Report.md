@@ -113,6 +113,8 @@ By using Cytoscape.js, we can set all the interactions we want.
 
 For the moment, the latter option seems to be the most suitable.
 
+***
+
 For one target molecule, several pathways are possible.
 
 ## How can we deal with the different pathways for one target molecule ?
